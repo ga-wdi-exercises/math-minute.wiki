@@ -1,1 +1,1 @@
-Welcome to the math-minute wiki!
+# If we had instructions, we'd put them here.
